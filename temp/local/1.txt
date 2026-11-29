@@ -14212,7 +14212,6 @@
 ||api.juliangcili.com^
 ||api.liumingye.cn^
 ||api.luckyorange.com^
-||api.megvii.com^
 ||api.mouseflow.com^
 ||api.myadsget.com^
 ||api.open.adsaide.cn^
@@ -14225,14 +14224,12 @@
 ||api.th.wanzjhb.com^
 ||api.us.hismarttv.com^
 ||api.userstyles.org^
-||api.verify.mob.com^
 ||api.vip.ptqy.gitv.tv^
 ||api.wqycq.com^
 ||api.wtzw.com^
 ||api.x8zs.com^
 ||api.xahc971.com^
 ||api.yfanads.com^
-||api.youtu.qq.com^
 ||api01pbmp.zhuishushenqi.com^
 ||api02u58f.zhuishushenqi.com^
 ||api1.kwaixiaodian.com^
@@ -14341,7 +14338,6 @@
 ||bdlog.tanx.com^
 ||bds.snssdk.com^
 ||bdsp.x.jd.com^
-||bdxiguaimg.com^
 ||bdyingxiaocms.cdn.bcebos.com^
 ||beacon.qq.com^
 ||beacons.gvt2.com^
@@ -14897,7 +14893,6 @@
 ||image.uczzd.cn^
 ||image2.printstation8.com^
 ||imagecloub.com^
-||images.pinduoduo.com^
 ||imapi2.snssdk.com^
 ||imapi5-oth-lq.zijieapi.com^
 ||imc.l.qq.com^
@@ -14932,7 +14927,6 @@
 ||iqid.iqiyi.com^
 ||iqiyi-mipdx.cn.miaozhen.com^
 ||iqiyim.adtrack.enlightent.cn^
-||ir-sdk.dun.163.com^
 ||irs03.com^
 ||is-lq.snssdk.com^
 ||is.snssdk.com.queniukw.com^
@@ -15367,7 +15361,6 @@
 ||openmsf.3g.qq.com^
 ||oplustrust.com^
 ||oppoer.me^
-||oppopay.com^
 ||opportunarch.iqiyi.com^
 ||opt5588.nvqiucq.com^
 ||optimus-ads-ykx.amap.com^
@@ -15441,7 +15434,6 @@
 ||partner.uc.cn^
 ||partnerads-test.ysm.yahoo.net^
 ||partnerads.ysm.yahoo.com^
-||passport.kuaishou.com^
 ||pcbrowser.dd.qq.com^
 ||pcdn-tracker.baidu.com^
 ||pcm-img.zhls.qq.com^
@@ -15872,7 +15864,6 @@
 ||tracking.miui.com^
 ||tracking.rus.miui.com^
 ||tracktp.sigmob.cn^
-||trade.taobao.com^
 ||tradplusad.com^
 ||trc.adsage.com^
 ||trezorsafe.academy^
@@ -16947,6 +16938,7 @@
 ||https-apple.com^
 ||huaweicdncmnet.inter.iqiyi.com^
 ||iadworkbench-soak.iad.apple.com^
+||ir-sdk.dun.163.com^
 ||iris.iad.apple.com^
 ||itjcqlp.icu^
 ||lalabaos1026.top^
@@ -17221,6 +17213,7 @@
 ||h-adashx.ut.uc.cn^
 ||hkrpg-log-upload.mihoyo.com^
 ||iadworkbench.apple.com^
+||images.pinduoduo.com^
 ||install2.kugou.com^
 ||invitemedia.com^
 ||jomodns.cn^
