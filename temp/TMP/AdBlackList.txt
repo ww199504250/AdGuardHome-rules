@@ -14194,6 +14194,7 @@ abtest.ai
 abtest.alibaba.com
 abtest.mistat.xiaomi.com
 abtest.swrve.com
+abtest.volceapplog.com
 abtest.ytkjsh.com
 abtest3-misc-hl.zijieapi.com
 abtest3-misc-lf.zijieapi.com
@@ -15237,6 +15238,7 @@ ad-bay.com
 ad-beacon-v01.uliza.jp
 ad-beta.flipboard.com
 ad-bls-tracking.lemino.docomo.ne.jp
+ad-brand-activity.soulapp.cn
 ad-brix.com
 ad-cache.dopool.com
 ad-cdn.qingting.fm
@@ -15286,6 +15288,7 @@ ad-ggtg-api.37.com.cn
 ad-goi.com
 ad-guardian.com
 ad-h5-cdn.soulapp.cn
+ad-h5-fe.soulapp-inc.cn
 ad-h5-station-cdn.soulapp.cn
 ad-hatena.com
 ad-hub.it
@@ -15883,6 +15886,7 @@ ad.snappea.com
 ad.snaptube.app
 ad.sohu.com
 ad.sooplive.co.kr
+ad.soulapp.cn
 ad.spielothek.so
 ad.spreaker.com
 ad.stsywl.com
@@ -20772,6 +20776,7 @@ adxsrver.com
 adxst.vivo.com.cn
 adxstatic.vivo.com.cn
 adxtag.online
+adxtool.sigmob.cn
 adxv.zum.com
 adxvip.com
 adxvsipicgwop.site
@@ -23849,6 +23854,7 @@ aline.alinecantarelli.com.br
 aline.institutoalinepinho.com
 alininginfeft.uno
 alinitroods.qpon
+alink.volceapplog.com
 alinks.outcomes4me.com
 alinpay.store
 alinxc.com
@@ -26970,8 +26976,6 @@ api-auth.zztfly.com
 api-c.dutils.com
 api-c.hiaiabc.com
 api-cfg.52qumao.com
-api-cloudfalcon.hismarttv.com
-api-cn.open.heytapmobi.com
 api-d.dutils.com
 api-d.hiaiabc.com
 api-dc-prod-008.cyou
@@ -26983,7 +26987,6 @@ api-devs.dutils.com
 api-df.dutils.com
 api-df.hiaiabc.com
 api-dll.dutils.com
-api-e189.21cn.com
 api-eas.52qumao.com
 api-error.dutils.com
 api-exc.dutils.com
@@ -27003,9 +27006,7 @@ api-gd.dutils.com
 api-gd.hiaiabc.com
 api-gdpr.voodoo-tech.io
 api-gi.getui.com
-api-gps.hismarttv.com
 api-greenkub.greenkub.fr
-api-gw.wtzw.com
 api-h.outgrow.co
 api-hotmart-tracking-manager.hotmart.com
 api-htp.beizi.biz
@@ -27051,12 +27052,10 @@ api-proxy.bee7.com
 api-push.com
 api-push.in.meizu.com
 api-push.meizu.com
-api-sc.wtzw.com
 api-sdk-tracking.beaconbank.jp
 api-sdk.beaconbank.jp
 api-secure.solvemedia.com
 api-share.mob.com
-api-shoppingguider.hismarttv.com
 api-shoulei-ssl.xunlei.com
 api-shrek.net.jumia.com.gh
 api-stape.bennimoda.com.br
@@ -27071,8 +27070,6 @@ api-telemetry.servers.getgo.com
 api-trace.kajicam.com
 api-tracking.alavancagemnasempresas.com
 api-u-ssl.xunlei.com
-api-ucc.soulapp.cn
-api-unisearch.hismarttv.com
 api-user.dalyfeds.com
 api-v2.kmoparkaalst.be
 api-v2.shareitgames.com
@@ -27080,7 +27077,6 @@ api-v3.mentamob.com
 api-v3.tinypass.com
 api-verify.dutils.com
 api-verify.hiaiabc.com
-api-vidaaasst.hismarttv.com
 api-visitor-analytics.intercom.com
 api-websystems.landing.ni.com
 api-yuedu.iqiyi.com
@@ -27373,7 +27369,6 @@ api.chalebaunilha.com.br
 api.chaleurgrill.com
 api.charmedodetalhe.com.br
 api.chavedeleiturabiblica.com.br
-api.chcatv.hismarttv.com
 api.chef-daily.com
 api.chien-heureux.fr
 api.chivafit.com.br
@@ -27569,10 +27564,8 @@ api.estilorustico.art.br
 api.estudiodearte.net
 api.etc-energy.com.br
 api.eternavitrine.com
-api.eu.hismarttv.com
 api.eudicasdopadrinho.com
 api.euluizsalles.com.br
-api.euro.hismarttv.com
 api.eurovation.tw
 api.eusoumarcospaulo.com.br
 api.evamansour.com.br
@@ -27600,7 +27593,6 @@ api.falandodeobesidade.com
 api.falatoria.com.br
 api.falcaonegro.com.br
 api.faleidemaiselesumiu.com.br
-api.fanqiesdk.com
 api.fantomeparis.com
 api.farmaciaartesanal.com
 api.farmarte.com
@@ -27637,7 +27629,6 @@ api.formobrasilrj.com.br
 api.formulacorrectiva.com
 api.fornetto.store
 api.fpleme.com.br
-api.fqnovel.com
 api.fratini.com.br
 api.fraytreinamentos.com.br
 api.ftaquisicoes.com.br
@@ -27672,7 +27663,6 @@ api.gimbal.com
 api.gioesteticaavancada.com.br
 api.gipinheirosc.com
 api.giraofertas.com.br
-api.globalphone.hismarttv.com
 api.gmibh.com.br
 api.gmjuazeiro.com
 api.gocredito.pt
@@ -27715,9 +27705,7 @@ api.hemaoficial.com
 api.herbalista.net
 api.herspace.com.br
 api.hey-honey.com
-api.higame.hismarttv.com
 api.hinutrition.com.br
-api.hismarttv.com
 api.hnperformancedigital.com.br
 api.hocl.dk
 api.homemaisforte.fun
@@ -27887,7 +27875,6 @@ api.linkmine.co.kr
 api.linkz.net
 api.liquidlink.cn
 api.lisoideal.com
-api.liumingye.cn
 api.livareviagens.com.br
 api.livemodass.com.br
 api.livestrategia.com
@@ -28131,7 +28118,6 @@ api.planovshape.com.br
 api.plantei.com.br
 api.platform.letv.com
 api.player.xcal.tv
-api.playlet.qq.com
 api.pmatic.com.br
 api.poll.aiseet.atianqi.com
 api.poll.video.qq.com
@@ -28224,7 +28210,6 @@ api.rvere.com
 api.ryanyao.design
 api.rynw.com
 api.s2shoes.com
-api.sa.hismarttv.com
 api.saborqueemagrece.com.br
 api.sabrinas.com.br
 api.sae.systems
@@ -28277,7 +28262,6 @@ api.sintaparis.com
 api.sistemavibra.com
 api.sitesmedicosrapidos.com.br
 api.skinpro.med.br
-api.sm.cn
 api.smartechmetrics.com
 api.smartx.com.br
 api.smbeat.jp
@@ -28410,7 +28394,6 @@ api.upcompanybr.com.br
 api.upimoveis.com.br
 api.upinsta.online
 api.uprealiza.com.br
-api.us.hismarttv.com
 api.usebepro.com.br
 api.usercentrics.eu
 api.userleap.com
@@ -28725,6 +28708,7 @@ apmcx60sm5.com
 apmebf.com
 apmengxin.com
 apmplus.ap-southeast-1.volces.com
+apmplus.hybrid.cn
 apmplus.volces.com
 apmruhdf.in
 apmtihukajqmjxd.xyz
@@ -49600,6 +49584,7 @@ cfxrrxfl.offerte.newbestagenziatim.it
 cfyhym.weightwatchers.fr
 cfzrh-xqwrv.site
 cfzskkkmjg.com
+cg.oceanengine.com
 cg.thecryptogo.com
 cg2017.com
 cg38hrusov.com
@@ -71640,7 +71625,6 @@ detarbureaux.qpon
 detars.com
 detatterrene.qpon
 detect.ergebnis-dienst.de
-detect.hismarttv.com
 detect.mb.qq.com
 detectbravecomfy.com
 detectdinner.com
@@ -75679,6 +75663,7 @@ doubleclicks.biz
 doubleclicks.me
 doubledeepclick.com
 doublegear.com
+doublejump.top
 doublelimpup.com
 doublemax.net
 doubleonclick.com
@@ -75799,14 +75784,12 @@ download*.vzuu.com
 download-adblock-zen.com
 download-alert.com
 download-archiver.ru
-download-juui-plugin.hismarttv.com
 download-performance.com
 download-ready.net
 download-readynow.com
 download-shares.com
 download-staging.planify.io
 download-stats.mozilla.org
-download-upgrade.hismarttv.com
 download.123cw.cn
 download.350.com
 download.56.com
@@ -77035,6 +77018,7 @@ dsp-creative.ubixioe.com
 dsp-idea.cdn.bcebos.com
 dsp-impr.youdao.com
 dsp-impr2.youdao.com
+dsp-test-x.jd.com
 dsp-track-global.zmaticoo.com
 dsp-x.jd.com
 dsp-x.jd.com.gslb.qianxun.com
@@ -79772,7 +79756,6 @@ eap.big5.enorth.com.cn
 eap.enorth.com.cn
 eapc.myvoy.de
 eapect.icu
-eapi.tymcdn.com
 eapifqzadrqgi.store
 eapsqp.golvshop.se
 eapytb.cloture-electrique.expert
@@ -85408,7 +85391,6 @@ esd.energie-schwaben.de
 esd5.espacestdenis.com
 esdcubited.uno
 esdipherecoordi.info
-esdk.tymcdn.com
 esdstz.raydel.co.kr
 esdykv.com
 esearchvision.com
@@ -85472,7 +85454,6 @@ eslprologmvp.com
 eslprotourmvp.com
 eslufnstwaboy.site
 esm1.net
-esmapi.dangbei.net
 esmoutonsenrages.fr
 esmr.eshopmarketer.com
 esmyinteuk.info
@@ -85622,7 +85603,6 @@ esveabkwjvkcj.space
 esvkay.unifriend.co.kr
 esvpnjdntgr.com
 esvunifeyiqhk.website
-esw.tymcdn.com
 eswaldderinao.site
 eswaldderinao.xyz
 eswfsinghtywb.website
@@ -88078,12 +88058,6 @@ eytqtjpjnmeas.com
 eytrijnihxqnx.online
 eytthwyiszpyd.site
 eyukzrfovohmi.space
-eyungameapi.tymcdn.com
-eyungamesdk.tymcdn.com
-eyungamesw.tymcdn.com
-eyunosapi.tymcdn.com
-eyunossdk.tymcdn.com
-eyunossw.tymcdn.com
 eyuqaovwllkth.space
 eyuufdyvvbosk.website
 eyvcjtoiwbrt.com
@@ -117133,6 +117107,8 @@ htlbid.com
 htlbtuvfahgzq.online
 htliaproject.com
 htlis.tubbytodd.com
+htls.umeng.com
+htls.umengcloud.com
 htlvni.atperrys.com
 htlvvqlcqvq.com
 htlwbn.icu
@@ -129151,6 +129127,7 @@ jimny.pro
 jimpaurgoucmogh.net
 jimpreissue.cyou
 jimsonphaeism.rest
+jimu.tuia.cn
 jimxaqrpqbxldt.com
 jin.7377727.com
 jin0cbonpi.ru
@@ -139699,7 +139676,6 @@ lf3-common-ckv-tos.pstatp.com
 lf3-data.volccdn.com
 lf3-developer.bytemastatic.com
 lf3-reading.fqnovelpic.com
-lf3-reading.fqnovelstatic.com
 lf3-sf-be-pack-sign.pglstatp-toutiao.com
 lf3-short.bytetos.com
 lf3-ttcdn-tos.pstatp.com
@@ -190666,7 +190642,6 @@ plugerr.com
 plugfundsbadger.com
 pluggedaskings.cfd
 pluggedlabs.com
-plugin-sync-upgrade-juui.hismarttv.com
 plugin.2easydroid.com
 plugin.gartivo-living.de
 plugin.management
@@ -192603,14 +192578,17 @@ prdohgp.cn
 prdqdbzquveuz.online
 prdredir.com
 prdwebcollector.ruetracking.com
+pre-aaid.umeng.com
 pre-acs.youku.com
 pre-app.dewu.com
 pre-app.soulapp-inc.cn
 pre-cache.video.iqiyi.com
 pre-employmentservices.adp.com
 pre-m.dewu.com
+pre-msg.umengcloud.com
 pre-production.rottne.com
 pre-sdk-config.alibaba-inc.com
+pre-ucc.umeng.com
 pre.03porno.com
 pre.102porno.club
 pre.102porno.net
@@ -193003,6 +192981,7 @@ prettypasttime.com
 prettypermission.pro
 prettytube.net
 prettytypicalimpatience.com
+preulogs.umeng.com
 preuquqre.com
 prev.focus-bikes.com
 prevacid.1.p2l.info
@@ -208872,6 +208851,7 @@ rwzweheqfaqct.space
 rwzxsuwwuijen.space
 rwzzeivpakyxql.com
 rx-test.capsulecares.com
+rx.ad.haolints.com
 rx.capsulecares.com
 rx.rotex.com.kw
 rx.traderrx.com.br
@@ -213302,6 +213282,7 @@ sdkclick.mobile.sina.cn
 sdkconf.avlyun.com
 sdkconf.msstatic.com
 sdkconfig.ad.india.xiaomi.com
+sdkconfig.ad.rus.xiaomi.com
 sdkconfig.ad.xiaomi.com.mshome.net
 sdkconfig.play.aiseet.atianqi.com
 sdkconfig.pulse.m10s.io
@@ -237184,6 +237165,7 @@ ssp.rambler.ru
 ssp.rutube.ru
 ssp.semuadisini.xyz
 ssp.seznam.cz
+ssp.soulapp.cn
 ssp.supersonicads.com
 ssp.tadseeker.com
 ssp.tencentmusic.com
@@ -275146,6 +275128,7 @@ universaldev.taylormadegolf.com
 universalflaskshrimp.com
 universalsrc.com
 universaltrackingcontainer.com
+universe.ad.live
 universe7.top
 universitycleaninglunch.com
 universityeminenceloosen.com
@@ -275862,9 +275845,6 @@ upgetcly.cyou
 upglideantijam.com
 upgliscorom.com
 upgrade-adservice.hismarttv.com
-upgrade-backup.hismarttv.com
-upgrade-juui.hismarttv.com
-upgrade-launcher.hismarttv.com
 upgrade-ms-home.com
 upgrade-update.hismarttv.com
 upgrade.m.tv.sohu.com
@@ -278390,7 +278370,6 @@ v6-data.video.dns.iqiyi.com
 v6-dcar-ad.dcarvod.com
 v6-gdvod.kwaicdn.com
 v6-novelapp-nxyd.fqnovelvod.com
-v6-novelapp.fqnovelvod.com
 v6-novelapp.ixigua.com
 v6.viayonetici.com
 v66-ad.ndcjl.com
