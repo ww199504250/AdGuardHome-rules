@@ -16809,6 +16809,7 @@
 ||ad.gameley.com^
 ||ad.hpplay.cn^
 ||ad.maoyan.com^
+||ad.nbxskeji.com^
 ||ad.player.baidu.com^
 ||ad.qingting.fm^
 ||ad.richmob.cn^
@@ -17098,6 +17099,7 @@
 ||recmd-cmp.hismarttv.com^
 ||recommend-drcn.hms.dbankcloud.cn^
 ||report.dxunion.cn^
+||report.shunchangzhixing.com^
 ||report.tv.kohesport.qq.com^
 ||res.hubcloud.com.cn^
 ||res1.applovin.com^
@@ -17120,6 +17122,7 @@
 ||saxysec.com^
 ||scs.openspeech.cn^
 ||sdk-ab-config.qquanquan.com^
+||sdk-adx.shanghailingye.cn^
 ||sdk-cache.video.ptqy.gitv.tv^
 ||sdk.ad.smaato.net^
 ||sdk.aqyad.com^
@@ -17130,6 +17133,7 @@
 ||sdkauth.hpplay.cn^
 ||sdkconf.avlyun.com^
 ||sdkconfig.play.aiseet.atianqi.com^
+||sdkg.fancyapi.com^
 ||sdownload.stargame.com^
 ||search.ixigua.com^
 ||search3-search.ixigua.com^
@@ -17147,6 +17151,7 @@
 ||ssp.cloooud.com^
 ||staging-notify.sec.miui.com^
 ||stat.dongqiudi.com^
+||static.fancyapi.com^
 ||statichf.shihuocdn.cn^
 ||stun.hitv.com^
 ||supply.inmobicdn.net^
@@ -17170,6 +17175,7 @@
 ||test.ad.xiaomi.com^
 ||test.e.ad.xiaomi.com^
 ||tk.statisticslinks.com^
+||tm.sigmob.cn^
 ||tmfmazu-wangka.m.qq.com^
 ||tmfmazu.m.qq.com^
 ||tmfsdk.m.qq.com^
@@ -17181,6 +17187,7 @@
 ||tracelog-debug.qquanquan.com^
 ||tracelog-debug.yunxish.com^
 ||tracker-prd.aldi.com.cn^
+||tstatic.66mobi.com^
 ||tuiguang.meitu.com^
 ||tvuser-ch.cedock.com^
 ||tx-p2p-pull.live-voip.com^
@@ -17438,7 +17445,6 @@
 ||qzs.gdt.qq.com^
 ||r.domobcdn.com^
 ||rcv.yunxish.com^
-||report.shunchangzhixing.com^
 ||resource.ad-scope.com.cn^
 ||s.adxvip.com^
 ||s.peplle.cn^
@@ -17467,7 +17473,6 @@
 ||telemetry-sdk-metrics.inmobi.cn^
 ||tj-adc.wtzw.com^
 ||tjjs.wtzw.com^
-||tm.sigmob.cn^
 ||tnc3-alisc1.zijieapi.com.queniuyk.com^
 ||tracker.medproad.com^
 ||trc-sdk.inmobi.cn^

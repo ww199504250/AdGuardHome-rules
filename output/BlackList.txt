@@ -1,5 +1,5 @@
-! 规则更新时间 2026年12月26日 14:36:01
-! 本规则数量 305573条
+! 规则更新时间 2026年12月26日 19:51:04
+! 本规则数量 305576条
 ! 更新频率 12小时
 ! 黑名单规则
 
@@ -15568,6 +15568,7 @@
 ||ad.nachtagenten.de^
 ||ad.napilapcsoport.hu^
 ||ad.naver.com^
+||ad.nbxskeji.com^
 ||ad.ne.com^
 ||ad.net^
 ||ad.net-tool.jp^
@@ -213018,6 +213019,7 @@
 ||sdk-ab-config-cdn.yunxish.com^
 ||sdk-ab-config.qquanquan.com^
 ||sdk-ab-config.yunxish.com^
+||sdk-adx.shanghailingye.cn^
 ||sdk-analytics-web.cloud.itau.com.br^
 ||sdk-api-v1.singular.net^
 ||sdk-api.kidoz.net^
@@ -270652,6 +270654,7 @@
 ||tst.smartdiet.bg^
 ||tst14netreal.com^
 ||tst16infra.com^
+||tstatic.66mobi.com^
 ||tstats-13fkh44r.com^
 ||tste.startribune.com^
 ||tstmh.eatmezcla.com^
