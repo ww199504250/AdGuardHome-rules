@@ -7099,7 +7099,6 @@
 ||wax.weibo.com^
 ||wax.weibo.com.cn^
 ||wazero.online^
-||wbapp.uve.weibo.com^
 ||wbwl.houyi.baofeng.net^
 ||wd-edge.sharethis.com^
 ||wda.ydt.com.cn^
@@ -17992,12 +17991,15 @@
 ||alicoccdnct-xn.inter.71edge.com^
 ||alltbcsp2p.baidu.com^
 ||analytics.adjust.cn^
+||analytics.us.tiktok.com^
 ||api-access.pangolin-sdk-toutiao5.com^
 ||api.aqyad.com^
 ||api.statsig.com^
 ||bid.shanghailingye.cn^
 ||boost-cmp.hismarttv.com^
+||brandvideo.biz.weibo.com^
 ||ccs.umeng.com^
+||cheka.biz.weibo.com^
 ||client-upload.cn-shanghai.log.aliyuncs.com^
 ||cnlogs.umengcloud.com^
 ||d.applovin.com^
@@ -18008,6 +18010,7 @@
 ||errnewlogos.umeng.com^
 ||et-eus.w.inmobi.com^
 ||eventv1.leidong.rayenergytech.com^
+||ex.m.jd.com^
 ||g-adnet.hiaiabc.com^
 ||g-staic.ganjingworld.com^
 ||g.dtv.cn.miaozhen.com^
@@ -18047,6 +18050,8 @@
 ||pcdn.yximgs.com^
 ||pica-a-display.diwodiwo.xyz^
 ||pica-ad-api.diwodiwo.xyz^
+||preload-click.uve.weibo.com^
+||preload-impression.uve.weibo.com^
 ||prod-mediate-events.applovin.com^
 ||prom-sdkv2.jysper.net^
 ||proxy.advp.apple.com^
@@ -18065,9 +18070,15 @@
 ||sdk.cferw.com^
 ||sdk.hzzfcm.com^
 ||sdk.zhangyuyidong.cn^
+||sdkaction.biz.weibo.com^
 ||sdkapi.cloooud.com^
+||sdkclick.biz.weibo.com^
+||sdkclick.uve.weibo.com^
 ||sdkg.fancyapi.com^
+||sdkmonitor.biz.weibo.com^
 ||sdownload.stargame.com^
+||seeds-sina.xycdn.com^
+||sh.jd.com^
 ||slb-p2p.vcloud.ks-live.com^
 ||ssp.cloooud.com^
 ||staging-notify.sec.miui.com^
@@ -18093,7 +18104,9 @@
 ||union-record.oss-cn-zhangjiakou.aliyuncs.com^
 ||v.adintl.cn^
 ||vd6.l.qq.com^
+||vs.biz.weibo.com^
 ||w1.askwai.com^
+||wbapp.uve.weibo.com^
 ||wxaintpcos.wxqcloud.qq.com.cn^
 ||xadsmartget.adgain.cn^
 ||xcx.dcad01.com^

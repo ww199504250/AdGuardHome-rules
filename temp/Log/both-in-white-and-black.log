@@ -1,59 +1,59 @@
 api-access.pangolin-sdk-toutiao1.com 存在于黑白名单
-WhiteLine#14 BlackLine#27084 父域: pangolin-sdk-toutiao1.com@BlackLine#187213
+WhiteLine#14 BlackLine#27085 父域: pangolin-sdk-toutiao1.com@BlackLine#187217
 
 api.sec.miui.com 存在于黑白名单
-WhiteLine#17 BlackLine#28378
+WhiteLine#17 BlackLine#28379
 
 auni.telecome.cn 存在于黑白名单
-WhiteLine#19 BlackLine#33090 父域: telecome.cn@BlackLine#261996
+WhiteLine#19 BlackLine#33091 父域: telecome.cn@BlackLine#262008
 
 auni.unioncom.cc 存在于黑白名单
-WhiteLine#20 BlackLine#33091 父域: unioncom.cc@BlackLine#279306
+WhiteLine#20 BlackLine#33092 父域: unioncom.cc@BlackLine#279318
 
 collector.github.com 存在于黑白名单
-WhiteLine#33 BlackLine#55021
+WhiteLine#33 BlackLine#55024
 
 d.toutiao.com 存在于黑白名单
-WhiteLine#35 BlackLine#61960
+WhiteLine#35 BlackLine#61963
 
 gaode-jmacs.m.taobao.com 存在于黑白名单
-WhiteLine#40 BlackLine#98357
+WhiteLine#40 BlackLine#98361
 
 h5.tv.mi.com 存在于黑白名单
-WhiteLine#48 BlackLine#112557
+WhiteLine#48 BlackLine#112561
 
 heukmsactivator.com 存在于黑白名单
-WhiteLine#49 BlackLine#114930
+WhiteLine#49 BlackLine#114934
 
 hot.browser.miui.com 存在于黑白名单
-WhiteLine#50 BlackLine#117292 父域: browser.miui.com@BlackLine#43090
+WhiteLine#50 BlackLine#117296 父域: browser.miui.com@BlackLine#43092
 
 img.shouji.sogou.com 存在于黑白名单
-WhiteLine#52 BlackLine#122781
+WhiteLine#52 BlackLine#122785
 
 log2.cmpassport.com 存在于黑白名单
-WhiteLine#54 BlackLine#152086 父域: cmpassport.com@BlackLine#53810
+WhiteLine#54 BlackLine#152090 父域: cmpassport.com@BlackLine#53813
 
 mis.g.mi.com 存在于黑白名单
-WhiteLine#58 BlackLine#167270
+WhiteLine#58 BlackLine#167274
 
 mtalk.google.com 存在于黑白名单
-WhiteLine#60 BlackLine#170809
+WhiteLine#60 BlackLine#170813
 
 resolver.msg.xiaomi.net 存在于黑白名单
-WhiteLine#67 BlackLine#206446
+WhiteLine#67 BlackLine#206452
 
 sdkreport.e.qq.com 存在于黑白名单
-WhiteLine#68 BlackLine#216230 父域: e.qq.com@BlackLine#79825
+WhiteLine#68 BlackLine#216240 父域: e.qq.com@BlackLine#79828
 
 security.browser.miui.com 存在于黑白名单
-WhiteLine#69 BlackLine#217274 父域: browser.miui.com@BlackLine#43090
+WhiteLine#69 BlackLine#217284 父域: browser.miui.com@BlackLine#43092
 
 security.snssdk.com 存在于黑白名单
-WhiteLine#70 BlackLine#217276 父域: snssdk.com@BlackLine#233153
+WhiteLine#70 BlackLine#217286 父域: snssdk.com@BlackLine#233165
 
 sentry.d.xiaomi.net 存在于黑白名单
-WhiteLine#71 BlackLine#217881
+WhiteLine#71 BlackLine#217892
 
 wan.douyu.com 存在于黑白名单
-WhiteLine#79 BlackLine#289321
+WhiteLine#79 BlackLine#289334

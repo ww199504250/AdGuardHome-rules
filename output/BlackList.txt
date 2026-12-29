@@ -1,5 +1,5 @@
-! 规则更新时间 2026年12月28日 18:22:38
-! 本规则数量 305765条
+! 规则更新时间 2026年12月29日 05:28:24
+! 本规则数量 305772条
 ! 更新频率 12小时
 ! 黑名单规则
 
@@ -25569,6 +25569,7 @@
 ||analytics.unibuddy.co^
 ||analytics.unilogcorp.com^
 ||analytics.unive.nl^
+||analytics.us.tiktok.com^
 ||analytics.usecalcpro.com^
 ||analytics.uwindsor.ca^
 ||analytics.uxmetrics.com^
@@ -87125,6 +87126,7 @@
 ||ewzavfde.xyz^
 ||ex-adreq-asia.vivoglobal.com^
 ||ex.as.pptv.com^
+||ex.m.jd.com^
 ||ex.mobmore.com^
 ||ex.newsland.com^
 ||ex.puata.info^
@@ -192745,6 +192747,8 @@
 ||preldom.ru^
 ||prelecdjladde.website^
 ||preligions.com^
+||preload-click.uve.weibo.com^
+||preload-impression.uve.weibo.com^
 ||preloanflubs.com^
 ||preloanplanum.cfd^
 ||prelstar.ru^
@@ -213244,6 +213248,7 @@
 ||sdkci.sigmob.com^
 ||sdkclick.com^
 ||sdkclick.mobile.sina.cn^
+||sdkclick.uve.weibo.com^
 ||sdkconf.avlyun.com^
 ||sdkconf.msstatic.com^
 ||sdkconfig.ad.india.xiaomi.com^
@@ -214179,6 +214184,7 @@
 ||seedpodflattop.qpon^
 ||seedr.com^
 ||seedr.ru^
+||seeds-sina.xycdn.com^
 ||seedscissors.com^
 ||seedtag.com^
 ||seedv.juiceplus.com^
@@ -222281,6 +222287,7 @@
 ||sh-qiruizx.com^
 ||sh.b.inhaabit.com^
 ||sh.hsfzexsg.com^
+||sh.jd.com^
 ||sh.nanoflashlights.com.au^
 ||sh.qihoo.com^
 ||sh.shashaplus.com^
